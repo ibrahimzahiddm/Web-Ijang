@@ -1,0 +1,24 @@
+/* =====================================================================
+   TEMA WARNA  -- ubah variabel di bawah untuk menyesuaikan warna logo.
+   Default sudah diambil dari logo: navy + emas + krem.
+   ===================================================================== */
+:root {
+  --color-primary: #12203f;        /* navy utama (judul, navbar, footer) */
+  --color-primary-dark: #0b1529;   /* navy lebih gelap */
+  --color-primary-soft: #1d2f5a;   /* navy lebih terang */
+  --color-accent: #c49a45;         /* emas (tombol, aksen) */
+  --color-accent-dark: #a97f2d;    /* emas saat hover */
+  --color-accent-soft: #f3e6c8;    /* emas pucat (badge, ikon) */
+  --color-bg: #ffffff;
+  --color-bg-alt: #f8f3e8;         /* krem hangat untuk section selang-seling */
+  --color-text: #2b3245;
+  --color-text-muted: #667085;
+  --color-on-primary: #ffffff;     /* teks di atas warna primer */
+
+  --font-heading: "Lora", Georgia, serif;
+  --font-body: "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --radius: 1rem;
+  --shadow-soft: 0 10px 30px rgba(18, 32, 63, 0.08);
+  --shadow-hover: 0 16px 40px rgba(18, 32, 63, 0.16);
+}
